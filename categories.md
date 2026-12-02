@@ -10,7 +10,7 @@ permalink: /categories/
     {% for post in category[1] %}
       <li>
         <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-        <small>({{ post.date | date: "%b %-d, %Y" }})</small>
+        <small>({{ post.date | date: site.date_format }})</small>
       </li>
     {% endfor %}
   </ul>
