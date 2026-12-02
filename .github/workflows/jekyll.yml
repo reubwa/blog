@@ -49,6 +49,9 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: bundle exec jekyll build
 
+      - name: Index site with Pagefind
+        run: npx --yes pagefind@1 --site _site
+
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
