@@ -27,7 +27,7 @@ layout: default
   </div>
 
   {% for category in page.categories %}
-    <a href="{{ '/categories/' | append: category | slugify | relative_url }}">
+    <a href="{{ '/categories#' | append: category | slugify | relative_url }}">
       {{ category }}
     </a>
     {% unless forloop.last %}, {% endunless %}
