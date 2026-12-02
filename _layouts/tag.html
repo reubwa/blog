@@ -1,0 +1,12 @@
+---
+layout: page
+---
+<ul class="post-list">
+  {% for post in page.posts %}
+  <li>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    <small>({{ post.date | date: site.minima.date_format }})</small>
+  </li>
+  {% endfor %}
+</ul>
+<p><a href="{{ 'archive.html' | relative_url }}">&larr; All tags</a></p>
