@@ -1,5 +1,5 @@
-Here you can say lots of fun things about your site.
+Sometimes rational,  
+often not
 
-Maybe say a some things about yourself.
-
-Or maybe what you plan to blog about.
+Mostly sensical,  
+but a consistent theme is another issue
