@@ -19,7 +19,9 @@ linkedin_username: "reubenwaring"
 ######### Nothing below needs to be changed (unless you know what you're doing) #########
 #########################################################################################
 theme: "minima"
-date_format: "%-d %B %Y"
+
+minima:
+  date_format: "%-d %b %Y"
 
 rss: rss
 
