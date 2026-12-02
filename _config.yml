@@ -38,6 +38,15 @@ plugins:
   - jekyll-feed
   - jekyll-sitemap
 
+jekyll-archives:
+  enabled: [categories, tags]
+  permalinks:
+    category: /categories/:name/
+    tag: /tags/:name/
+  layouts:
+    category: category
+    tag: tag
+
 titles_from_headings:
   strip_title: true
   collections: true

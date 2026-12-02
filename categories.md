@@ -5,7 +5,7 @@ permalink: /categories/
 ---
 
 {% for category in site.categories %}
-  <h3 id="{{ category[0] | slugify }}">{{ category[0] }}</h3>
+  <h3 id="{{ category[0] | slugify }}"><a href="{{ '/categories/' | relative_url }}{{ category[0] | slugify }}/">{{ category[0] }}</a></h3>
   <ul>
     {% for post in category[1] %}
       <li>

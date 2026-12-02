@@ -16,6 +16,11 @@ group :jekyll_plugins do
   gem "jekyll-feed"
   gem "jekyll-sitemap"
 
+  # Per-category and per-tag archive pages (/categories/<name>/ and
+  # /tags/<name>/). Not on the GitHub Pages whitelist - this only
+  # works thanks to the full-fat Actions build.
+  gem "jekyll-archives"
+
   # These run by default on the built-in GitHub Pages build - included
   # so the full-fat build behaves identically ({% seo %}, front-matter-free
   # pages, headings-as-titles, relative markdown links, etc.)
