@@ -1,9 +1,3 @@
----
-layout: post
-title: "My Blog Post Title"
-date: 2026-12-02
-comments: false
----
 
 ## Blog Post Title From First Header
 
