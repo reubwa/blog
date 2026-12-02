@@ -7,6 +7,10 @@ description: "Quite possibly the world's greatest website..." # This will show u
 url: "https://reubenwaring.co.uk"
 baseurl: "/blog"
 
+header_pages:
+  - archive.md
+  - categories.md
+
 # Email / Social media user names used by the minima theme:
 # All of these are optional and can be removed or commented out
 # email: "example@mail.com"
