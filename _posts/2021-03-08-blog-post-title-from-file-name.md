@@ -1,3 +1,10 @@
+---
+layout: post
+title: "My Blog Post Title"
+date: 2026-12-02
+comments: false
+---
+
 ## Blog Post Title From First Header
 
 Due to a plugin called `jekyll-titles-from-headings` which is supported by GitHub Pages by default. The above header (in the markdown file) will be automatically used as the pages title.
