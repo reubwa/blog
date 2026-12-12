@@ -8,6 +8,7 @@ url: "https://reubenwaring.co.uk"
 baseurl: "/blog"
 
 header_pages:
+  - elsewhere.md
   - archive.md
   - categories.md
   - search.md
