@@ -33,7 +33,7 @@ Besides giving us what felt like a myriad of incomprehensible codes, we learnt t
 
 Before we even started our projects as a part of this module, our module leader was keen to teach us planning techniques, such as user stories and MoSCoW. We found these helpful, particularly as we had to ensure we were meeting our client's requirements from their brief and balancing this with our time considerations.
 
-![A portion of our first MoSCoW analysis](https://reubenwaring.co.uk/moscow1.png)
+![A portion of our first MoSCoW analysis]([https://raw.githubusercontent.com/reubwa/reubwa.github.io/refs/heads/main/static/moscow1.png)
 *A portion of our first MoSCoW analysis (I insisted on using arrows to link points that I thought shared similarities)*
 
 As you can also see, we used a 'points' system. We assigned these by consensus, and they made it easier for us to plan ahead, manage our time and figure out which features we thought that we would be able to implement easier, and those we felt would be more difficult.
