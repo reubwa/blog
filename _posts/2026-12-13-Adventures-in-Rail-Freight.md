@@ -1,12 +1,10 @@
 ---
 layout: post
 title: "Adventures in Rail Freight"
-date: 2026-12-12
+date: 2026-12-13
 categories: [University, Programming]
 tags: [React, Leaflet, APIs]
 ---
-
-🏗️⚠️ Warning! This post is still under construction (apologies!) It's still pretty informative (if I do say so myself), but not everything's here just yet.
 
 During the second year of my degree, I was a part of a group tasked with designing and developing a Rail Freight tracker to an external client's brief. We used React.js, Leaflet and TypeScript.
 
@@ -33,7 +31,45 @@ Besides giving us what felt like a myriad of incomprehensible codes, we learnt t
 
 Before we even started our projects as a part of this module, our module leader was keen to teach us planning techniques, such as user stories and MoSCoW. We found these helpful, particularly as we had to ensure we were meeting our client's requirements from their brief and balancing this with our time considerations.
 
-![A portion of our first MoSCoW analysis](https://raw.githubusercontent.com/reubwa/reubwa.github.io/refs/heads/main/static/moscow1.png)
+![A portion of our first MoSCoW analysis](https://reubenwaring.co.uk/moscow1.png)
 *A portion of our first MoSCoW analysis (I suggested using arrows to link points that I thought shared similarities)*
 
 As you can also see, we used a 'points' system. We assigned these by consensus, and they made it easier for us to plan ahead, manage our time and figure out which features we thought that we would be able to implement easier, and those we felt would be more difficult.
+
+We then moved to the prototyping stage (we used Figma both here and in our planning stage). We spent a quite a bit of time on refining not only our UI model (we eventually settled on sidebars), but also on what went into them and how they would be structured/laid out. This was important, as we had to try to figure out what information from the dataset would be most relevant to any potential user and what prominence we should give each one.
+
+![A portion of our Figma prototype](https://reubenwaring.co.uk/rft-figma.png)
+*A portion of our Figma prototype*
+
+## Development
+
+We worked in two week-long sprints. In the first sprint, we prioritised what we considered to be core features, such as the ability to filter TIPLOCs, the ability to click one on a map and see more details in the sidebar and the ability to see specific departures from a TIPLOC.
+
+![A screenshot of our project from the end of the first sprint](https://reubenwaring.co.uk/rft-main.png)
+*This is what our project looked like by the end of the first sprint*
+
+In the second sprint, we focused primarily on implementing live data and a few cosmetic/usability improvements:
+
+![Screenshot showing a journey line on the map, and the selected TIPLOC is highlighted prominently](https://reubenwaring.co.uk/rft-map-annotations.png)
+*Routes were now actually displayed on the map, and the selected TIPLOC was highlighted prominently*
+
+I tried to embed some GIFs here, showing our feature where the map would refocus the viewport to emphasise the selected TIPLOC. If you're interested, you can [download them here](https://github.com/reubwa/imgdump/releases/tag/init).
+
+We also implemented tests as a part of our second sprint. We managed to achieve pretty good coverage:
+
+![Test coverage badge](https://raw.githubusercontent.com/reubwa/project-velodrome-mirror/refs/heads/main/test-passing-badge.svg)
+
+And finally, some examples of the live information itself:
+
+|     |     |
+|-----|-----|
+|![Live info](https://reubenwaring.co.uk/rft-liveinfo-1.png)|![Live info](https://reubenwaring.co.uk/rft-liveinfo-2.png)|
+|![Live info](https://reubenwaring.co.uk/rft-liveinfo-3.png)|![Live info](https://reubenwaring.co.uk/rft-liveinfo-4.png)|
+
+A few notes: firstly, the little train icon in the sidebar (top right screenshot) shows the current, live position of the train. Secondly, the bottom right screenshot shows a completed journey. It's a great example of how we stitched together data from the two APIs, as the stops next to grey track (rather than black) and with only one time were not returned in one of the two API responses.
+
+## Conclusion
+
+We presented to our client twice, and on both occasions they seemed incredibly pleased with what we had built and how we had built it. After our work had been marked, we ended up receiving a first for it.
+
+Unfortunately, the API is private so the demo no longer functions. If you'd like to have a poke around at the source code, I've [mirrored it here](https://github.com/reubwa/project-velodrome-mirror).
