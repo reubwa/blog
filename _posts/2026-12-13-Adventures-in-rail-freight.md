@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Adventures in Rail Freight"
+title: "Adventures in rail freight"
 date: 2026-12-13
 categories: [University, Programming]
 tags: [React, Leaflet, APIs]
