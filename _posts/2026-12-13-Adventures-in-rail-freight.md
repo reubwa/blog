@@ -53,8 +53,6 @@ In the second sprint, we focused primarily on implementing live data and a few c
 ![Screenshot showing a journey line on the map, and the selected TIPLOC is highlighted prominently](https://reubenwaring.co.uk/rft-map-annotations.png)
 *Routes were now actually displayed on the map, and the selected TIPLOC was highlighted prominently*
 
-I tried to embed some GIFs here, showing our feature where the map would refocus the viewport to emphasise the selected TIPLOC. If you're interested, you can [download them here](https://github.com/reubwa/imgdump/releases/tag/init).
-
 We also implemented tests as a part of our second sprint. We managed to achieve pretty good coverage:
 
 ![Test coverage badge](https://raw.githubusercontent.com/reubwa/project-velodrome-mirror/refs/heads/main/test-passing-badge.svg)
